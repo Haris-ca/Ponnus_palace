@@ -1,4 +1,4 @@
-```groovy
+
 // Jenkinsfile - Project 02
 // CI/CD Pipeline with Separate Build and Deployment Servers
 
